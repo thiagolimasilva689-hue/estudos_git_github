@@ -1,0 +1,28 @@
+o que é controle de versão?
+é uma tecnica que ajudar a gerenciar o codigo fonte
+
+registrando todas as alterações e modificaçoes do codigo, podendo também reverter as mesmas
+
+criar versões de um software em diferentes estagios podendo alterar entte elas
+
+cada membro da equipe pode trabalhar em uma versão diferente
+
+as ferramentas de software mais usadas para isso são o git e svn
+
+o que é git?
+é o sistema de controle de versões mais utilizando do mundo atualmente
+
+git é baseado em repositorios, que contém todas as versões do codigo e também as copias de cada dev
+
+o que é repositorios?
+
+é aonde o codigo será armazenado
+cada projeto tem um repositorio
+
+nos armazenamos os repos em servidores que são especilizados em gerencialos que são eles principalmente:
+github 
+bitbucket
+
+o que é github?
+é serviço para gerenciar repos gratuito
+
