@@ -1,0 +1,1 @@
+print("Python é uma linguagem bastante legal e versantil")
