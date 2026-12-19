@@ -1,0 +1,6 @@
+git clone ele baixar o repositorio dentro da sua maquina
+exemplo:
+        git clone https://github.com/thiagolimasilva689-hue/estudos_git_github.git 
+
+git rm ele remover arquivo do monitariamento do git
+exemplo git rm eu_gosto_php
